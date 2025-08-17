@@ -1,5 +1,5 @@
 import { useState } from "react";
-const API_BASE = "http://localhost:5001";
+const API_BASE = "https://ai-summarizer-backend-gact.onrender.com";
 
 function App() {
   const [transcript, setTranscript] = useState("");
